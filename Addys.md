@@ -3,9 +3,7 @@
 [@speedstarkiwi](https://github.com/speedstarkiwi/)
 
 # Addys
-This may not be true, so please make a pull request to update it.
-
-Example dumper: https://github.com/LLethul/ExampleDumper
+This may not be true, so please make a pull request to update it. Click [here](https://github.com/LLethul/ExampleDumper) for an example dumper.
 
 ## **Print**
 This is the easiest to get.
