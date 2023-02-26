@@ -11,7 +11,7 @@ int print_call = EyeStep::util::nextCall(EyeStep::scanner::scan_xrefs("Video rec
 uintptr_t print_address = base + EyeStep::util::raslr(print_call - 0x400000);
 ```
 
-## **luau_load**
+## **LuaVM::load**
 This is a little more difficult.
 XRefs: "oldResult, moduleRef  = ...";
 
